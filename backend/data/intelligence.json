@@ -1,0 +1,19 @@
+{
+  "kpis": {
+    "totalTrainees": 69,
+    "activeBootcamps": 2,
+    "activeBatches": 3,
+    "averagePerformance": 82,
+    "projectReady": 45,
+    "needsTraining": 5
+  },
+  "recentActivity": [
+    { "id": 1, "message": "Batch A completed React assessment.", "time": "2 hours ago" },
+    { "id": 2, "message": "New trainer Jane Smith onboarded.", "time": "1 day ago" },
+    { "id": 3, "message": "Bob Williams marked as At Risk.", "time": "2 days ago" }
+  ],
+  "trainerNotifications": [
+    { "id": 1, "message": "Review pending for FastAPI projects." },
+    { "id": 2, "message": "Schedule 1-on-1 with Bob Williams." }
+  ]
+}

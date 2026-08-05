@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "batchCode": "FDE-2026-A",
+    "batchName": "Freshers DE Alpha",
+    "bootcampId": 1,
+    "startDate": "2026-01-05",
+    "endDate": "2026-04-30",
+    "trainer": "Multiple",
+    "numberOfTrainees": 25,
+    "status": "Completed"
+  },
+  {
+    "id": 2,
+    "batchCode": "FDE-2026-B",
+    "batchName": "Freshers DE Beta",
+    "bootcampId": 1,
+    "startDate": "2026-01-05",
+    "endDate": "2026-04-30",
+    "trainer": "Multiple",
+    "numberOfTrainees": 25,
+    "status": "Completed"
+  },
+  {
+    "id": 3,
+    "batchCode": "LDE-2026-A",
+    "batchName": "Lateral DE Upskill",
+    "bootcampId": 2,
+    "startDate": "2026-05-15",
+    "endDate": "2026-07-31",
+    "trainer": "Multiple",
+    "numberOfTrainees": 20,
+    "status": "Completed"
+  }
+]

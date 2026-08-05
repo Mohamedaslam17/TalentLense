@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentLense</title>
+    <!-- Fluent UI System Icons (CDN) -->
+    <link rel="stylesheet" href="https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/office-ui-fabric-core/css/fabric.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="ms-Fabric" dir="ltr">
+    <div id="app-root">
+        <!-- SPA content injected here -->
+        <div class="loading-container">
+            <div class="spinner"></div>
+            <p>Loading TalentLense...</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/config/config.js"></script>
+    <script src="/services/api.js"></script>
+    
+    <!-- Components -->
+    <script src="/components/sidebar.js"></script>
+    <script src="/components/topnav.js"></script>
+    <script src="/components/modal.js"></script>
+
+    <!-- Pages -->
+    <script src="/pages/login.js"></script>
+    <script src="/pages/dashboard.js"></script>
+    <script src="/pages/bootcamps.js"></script>
+    <script src="/pages/batches.js"></script>
+    <script src="/pages/trainers.js"></script>
+    <script src="/pages/trainees.js"></script>
+    <script src="/pages/trainee-profile.js"></script>
+    <script src="/pages/assessments.js"></script>
+    <script src="/pages/reports.js"></script>
+
+    <!-- App / Router Entry -->
+    <script src="/utils/router.js"></script>
+</body>
+</html>

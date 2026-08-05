@@ -1,0 +1,10 @@
+[
+  {"id": 1, "name": "Weekly Test 1", "type": "Test"},
+  {"id": 2, "name": "Weekly Test 2", "type": "Test"},
+  {"id": 3, "name": "Weekly Test 3", "type": "Test"},
+  {"id": 4, "name": "Weekly Test 4", "type": "Test"},
+  {"id": 5, "name": "Assignment", "type": "Assignment"},
+  {"id": 6, "name": "Practical Assessment", "type": "Practical"},
+  {"id": 7, "name": "Module Test", "type": "Test"},
+  {"id": 8, "name": "Trainer Feedback", "type": "Feedback"}
+]

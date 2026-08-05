@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Freshers Data Engineering Bootcamp 2026",
+    "description": "Comprehensive foundational bootcamp for new campus hires focusing on Data Engineering, Python, SQL, and Cloud platforms.",
+    "type": "Freshers",
+    "technologies": ["Python", "SQL", "Azure Data Factory", "Databricks", "Power BI"],
+    "startDate": "2026-01-05",
+    "endDate": "2026-04-30",
+    "duration": "16 weeks",
+    "status": "Completed",
+    "totalBatches": 2,
+    "totalTrainers": 4,
+    "totalTrainees": 50
+  },
+  {
+    "id": 2,
+    "name": "Lateral Data Engineering Upskilling Bootcamp 2026",
+    "description": "Advanced upskilling program for lateral hires to align with enterprise data architecture standards and advanced analytics.",
+    "type": "Lateral",
+    "technologies": ["Apache Spark", "Snowflake", "Azure Synapse", "Kafka", "Python"],
+    "startDate": "2026-05-15",
+    "endDate": "2026-07-31",
+    "duration": "11 weeks",
+    "status": "Completed",
+    "totalBatches": 1,
+    "totalTrainers": 3,
+    "totalTrainees": 20
+  }
+]

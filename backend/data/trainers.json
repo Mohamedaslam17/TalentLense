@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "trainerName": "Arjun Desai",
+    "employeeId": "TRN-1042",
+    "email": "arjun.desai@talentlense.demo",
+    "technologies": ["Python", "Apache Spark"],
+    "assignedModules": ["Core Python", "Spark Dataframes"],
+    "assignedBootcamp": [1, 2],
+    "assignedBatch": [1, 2, 3],
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "trainerName": "Priya Sharma",
+    "employeeId": "TRN-1089",
+    "email": "priya.sharma@talentlense.demo",
+    "technologies": ["SQL", "Snowflake", "Azure Synapse"],
+    "assignedModules": ["Relational DBs", "Cloud Data Warehousing"],
+    "assignedBootcamp": [1, 2],
+    "assignedBatch": [1, 2, 3],
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "trainerName": "Rahul Verma",
+    "employeeId": "TRN-1102",
+    "email": "rahul.verma@talentlense.demo",
+    "technologies": ["Azure Data Factory", "Power BI"],
+    "assignedModules": ["Data Pipelines", "Data Visualization"],
+    "assignedBootcamp": [1],
+    "assignedBatch": [1, 2],
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "trainerName": "Sneha Iyer",
+    "employeeId": "TRN-1156",
+    "email": "sneha.iyer@talentlense.demo",
+    "technologies": ["Databricks", "Kafka"],
+    "assignedModules": ["Streaming", "Databricks Workspace"],
+    "assignedBootcamp": [1, 2],
+    "assignedBatch": [1, 2, 3],
+    "status": "Active"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "SQL": [
+    { "text": "Practice complex CTEs and Window Functions", "priority": "High" },
+    { "text": "Review query optimization techniques", "priority": "Medium" }
+  ],
+  "Python": [
+    { "text": "Practice Object-Oriented Programming exercises", "priority": "High" },
+    { "text": "Solve Pandas data manipulation problems", "priority": "Medium" }
+  ],
+  "Snowflake": [
+    { "text": "Revise Snowflake Streams and Tasks", "priority": "High" },
+    { "text": "Understand Data Sharing concepts", "priority": "Low" }
+  ],
+  "dbt": [
+    { "text": "Practice dbt Incremental Models", "priority": "High" },
+    { "text": "Implement dbt tests and documentation", "priority": "Medium" }
+  ],
+  "Azure Data Factory": [
+    { "text": "Improve Azure Data Factory Pipelines", "priority": "High" },
+    { "text": "Practice trigger-based executions", "priority": "Medium" }
+  ],
+  "Databricks": [
+    { "text": "Review PySpark DataFrame APIs", "priority": "High" },
+    { "text": "Practice Delta Lake time travel", "priority": "Medium" }
+  ],
+  "Power BI": [
+    { "text": "Practice DAX calculations (CALCULATE, FILTER)", "priority": "High" },
+    { "text": "Improve report data modeling (Star Schema)", "priority": "Medium" }
+  ],
+  "Testing": [
+    { "text": "Focus on unit testing principles", "priority": "Medium" },
+    { "text": "Write basic PyTest cases", "priority": "Low" }
+  ],
+  "End-to-End Simulation Project": [
+    { "text": "Review architecture design patterns", "priority": "High" }
+  ],
+  "Certification": [
+    { "text": "Attempt another Mock Assessment", "priority": "High" }
+  ]
+}

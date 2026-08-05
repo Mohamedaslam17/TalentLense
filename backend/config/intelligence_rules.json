@@ -1,0 +1,42 @@
+{
+  "projectReadiness": [
+    {
+      "status": "Project Ready",
+      "minScore": 85,
+      "maxScore": 100,
+      "requiredComponents": ["Practical Assessment"]
+    },
+    {
+      "status": "Project Ready with Mentoring",
+      "minScore": 75,
+      "maxScore": 84.99,
+      "requiredComponents": []
+    },
+    {
+      "status": "Additional Training Required",
+      "minScore": 60,
+      "maxScore": 74.99,
+      "requiredComponents": []
+    },
+    {
+      "status": "Reassessment Recommended",
+      "minScore": 0,
+      "maxScore": 59.99,
+      "requiredComponents": []
+    }
+  ],
+  "domains": [
+    {
+      "name": "Data Engineering",
+      "keyModules": ["Python", "Snowflake", "Azure Data Factory", "Databricks"]
+    },
+    {
+      "name": "Analytics Engineering",
+      "keyModules": ["SQL", "dbt", "Snowflake"]
+    },
+    {
+      "name": "BI & Reporting",
+      "keyModules": ["SQL", "Power BI"]
+    }
+  ]
+}

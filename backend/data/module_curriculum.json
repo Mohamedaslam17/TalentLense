@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "SQL"},
+  {"id": 2, "name": "Python"},
+  {"id": 3, "name": "Snowflake"},
+  {"id": 4, "name": "dbt"},
+  {"id": 5, "name": "Azure Data Factory"},
+  {"id": 6, "name": "Databricks"},
+  {"id": 7, "name": "Power BI"},
+  {"id": 8, "name": "Testing"},
+  {"id": 9, "name": "End-to-End Simulation Project"},
+  {"id": 10, "name": "Certification"}
+]
