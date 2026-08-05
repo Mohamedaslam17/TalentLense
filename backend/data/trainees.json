@@ -1,12 +1,156 @@
 [
-  { "id": 1, "employeeId": "EMP-2001", "name": "Aditya Patel", "email": "aditya.patel@talentlense.demo", "experience": "Fresher", "assignedBootcamp": 1, "assignedBatch": 1, "technologies": ["Python", "SQL"], "status": "Active" },
-  { "id": 2, "employeeId": "EMP-2002", "name": "Kavya Nair", "email": "kavya.nair@talentlense.demo", "experience": "Fresher", "assignedBootcamp": 1, "assignedBatch": 1, "technologies": ["Python", "SQL"], "status": "Active" },
-  { "id": 3, "employeeId": "EMP-2003", "name": "Rohan Gupta", "email": "rohan.gupta@talentlense.demo", "experience": "Fresher", "assignedBootcamp": 1, "assignedBatch": 1, "technologies": ["Python", "SQL"], "status": "Active" },
-  { "id": 4, "employeeId": "EMP-2004", "name": "Neha Reddy", "email": "neha.reddy@talentlense.demo", "experience": "Fresher", "assignedBootcamp": 1, "assignedBatch": 2, "technologies": ["Python", "SQL"], "status": "Active" },
-  { "id": 5, "employeeId": "EMP-2005", "name": "Vikram Singh", "email": "vikram.singh@talentlense.demo", "experience": "Fresher", "assignedBootcamp": 1, "assignedBatch": 2, "technologies": ["Python", "SQL"], "status": "Active" },
-  { "id": 6, "employeeId": "EMP-2006", "name": "Ananya Joshi", "email": "ananya.joshi@talentlense.demo", "experience": "Fresher", "assignedBootcamp": 1, "assignedBatch": 2, "technologies": ["Python", "SQL"], "status": "Active" },
-  { "id": 7, "employeeId": "EMP-3001", "name": "Siddharth Rao", "email": "siddharth.rao@talentlense.demo", "experience": "Lateral - 3 Yrs", "assignedBootcamp": 2, "assignedBatch": 3, "technologies": ["Apache Spark", "Snowflake"], "status": "Active" },
-  { "id": 8, "employeeId": "EMP-3002", "name": "Meera Krishnan", "email": "meera.krishnan@talentlense.demo", "experience": "Lateral - 4 Yrs", "assignedBootcamp": 2, "assignedBatch": 3, "technologies": ["Apache Spark", "Snowflake"], "status": "Active" },
-  { "id": 9, "employeeId": "EMP-3003", "name": "Karan Malhotra", "email": "karan.malhotra@talentlense.demo", "experience": "Lateral - 2.5 Yrs", "assignedBootcamp": 2, "assignedBatch": 3, "technologies": ["Apache Spark", "Snowflake"], "status": "Active" },
-  { "id": 10, "employeeId": "EMP-3004", "name": "Shruti Banerjee", "email": "shruti.banerjee@talentlense.demo", "experience": "Lateral - 5 Yrs", "assignedBootcamp": 2, "assignedBatch": 3, "technologies": ["Apache Spark", "Snowflake"], "status": "Active" }
+  {
+    "id": 1,
+    "employeeId": "EMP-2001",
+    "name": "Aditya Patel",
+    "email": "aditya.patel@talentlense.demo",
+    "experience": "Fresher",
+    "assignedBootcamp": 1,
+    "assignedBatch": 1,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "employeeId": "EMP-2002",
+    "name": "Kavya Nair",
+    "email": "kavya.nair@talentlense.demo",
+    "experience": "Fresher",
+    "assignedBootcamp": 1,
+    "assignedBatch": 1,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "employeeId": "EMP-2003",
+    "name": "Rohan Gupta",
+    "email": "rohan.gupta@talentlense.demo",
+    "experience": "Fresher",
+    "assignedBootcamp": 1,
+    "assignedBatch": 1,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "employeeId": "EMP-2004",
+    "name": "Neha Reddy",
+    "email": "neha.reddy@talentlense.demo",
+    "experience": "Fresher",
+    "assignedBootcamp": 1,
+    "assignedBatch": 2,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "employeeId": "EMP-2005",
+    "name": "Vikram Singh",
+    "email": "vikram.singh@talentlense.demo",
+    "experience": "Fresher",
+    "assignedBootcamp": 1,
+    "assignedBatch": 2,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 6,
+    "employeeId": "EMP-2006",
+    "name": "Ananya Joshi",
+    "email": "ananya.joshi@talentlense.demo",
+    "experience": "Fresher",
+    "assignedBootcamp": 1,
+    "assignedBatch": 2,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "employeeId": "EMP-3001",
+    "name": "Siddharth Rao",
+    "email": "siddharth.rao@talentlense.demo",
+    "experience": "Lateral - 3 Yrs",
+    "assignedBootcamp": 2,
+    "assignedBatch": 3,
+    "technologies": [
+      "Apache Spark",
+      "Snowflake"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 8,
+    "employeeId": "EMP-3002",
+    "name": "Meera Krishnan",
+    "email": "meera.krishnan@talentlense.demo",
+    "experience": "Lateral - 4 Yrs",
+    "assignedBootcamp": 2,
+    "assignedBatch": 3,
+    "technologies": [
+      "Apache Spark",
+      "Snowflake"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 9,
+    "employeeId": "EMP-3003",
+    "name": "Karan Malhotra",
+    "email": "karan.malhotra@talentlense.demo",
+    "experience": "Lateral - 2.5 Yrs",
+    "assignedBootcamp": 2,
+    "assignedBatch": 3,
+    "technologies": [
+      "Apache Spark",
+      "Snowflake"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": 10,
+    "employeeId": "EMP-3004",
+    "name": "Shruti Banerjee",
+    "email": "shruti.banerjee@talentlense.demo",
+    "experience": "Lateral - 5 Yrs",
+    "assignedBootcamp": 2,
+    "assignedBatch": 3,
+    "technologies": [
+      "Apache Spark",
+      "Snowflake"
+    ],
+    "status": "Active"
+  },
+  {
+    "employeeId": "EMP-3078",
+    "name": "Aslam",
+    "email": "asla@gmail.com",
+    "experience": "fresher",
+    "assignedBootcamp": null,
+    "assignedBatch": 1,
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "status": "Active",
+    "id": 11
+  }
 ]

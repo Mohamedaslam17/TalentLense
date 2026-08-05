@@ -104,11 +104,15 @@ class TraineeProfilePage {
                     <div class="grid grid-cols-2" style="margin-bottom: var(--spacing-lg);">
                         <div class="card">
                             <div class="card-header"><h3 class="card-title">Module Performance Breakdown</h3></div>
-                            <canvas id="profileBarChart" height="250"></canvas>
+                            <div style="position: relative; height: 250px; width: 100%;">
+                                <canvas id="profileBarChart"></canvas>
+                            </div>
                         </div>
                         <div class="card">
                             <div class="card-header"><h3 class="card-title">Learning Progress Timeline</h3></div>
-                            <canvas id="profileLineChart" height="250"></canvas>
+                            <div style="position: relative; height: 250px; width: 100%;">
+                                <canvas id="profileLineChart"></canvas>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -226,7 +230,7 @@ class TraineeProfilePage {
         }
 
         const lineCtx = document.getElementById('profileLineChart');
-        if (lineCtx && analytics.timeline.length > 0) {
+        if (lineCtx && analytics.timeline?.length > 0) {
             const timeline = [...analytics.timeline].reverse();
             new Chart(lineCtx, {
                 type: 'line',

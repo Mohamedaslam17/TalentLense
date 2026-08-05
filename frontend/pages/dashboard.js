@@ -60,7 +60,9 @@ class DashboardPage {
             <div class="grid grid-cols-2" style="margin-bottom: var(--spacing-lg);">
                 <div class="card">
                     <div class="card-header"><h3 class="card-title">Module Performance Overview</h3></div>
-                    <canvas id="modulePerfChart" height="250"></canvas>
+                    <div style="position: relative; height: 250px; width: 100%;">
+                        <canvas id="modulePerfChart"></canvas>
+                    </div>
                 </div>
                 <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
                     <div class="card-header"><h3 class="card-title">Performance Insights</h3></div>
@@ -203,7 +205,9 @@ class DashboardPage {
             <div class="grid grid-cols-2" style="margin-bottom: var(--spacing-lg);">
                 <div class="card">
                     <div class="card-header"><h3 class="card-title">Learning Progress</h3></div>
-                    <canvas id="traineeLineChart" height="200"></canvas>
+                    <div style="position: relative; height: 200px; width: 100%;">
+                        <canvas id="traineeLineChart"></canvas>
+                    </div>
                 </div>
                 <div class="card">
                     <div class="card-header"><h3 class="card-title">Recent Assessments</h3></div>
@@ -234,7 +238,7 @@ class DashboardPage {
 
     static initTraineeCharts(data) {
         const ctx = document.getElementById('traineeLineChart');
-        if (!ctx) return;
+        if (!ctx || !data.timeline?.length) return;
         
         // Reverse timeline to show chronologically (assuming backend returned descending)
         const timeline = [...data.timeline].reverse();

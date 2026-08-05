@@ -45,13 +45,17 @@
     --shadow-lg: 0 6.4px 14.4px 0 rgba(0,0,0,0.132), 0 1.2px 3.6px 0 rgba(0,0,0,0.108);
 }
 
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     background-color: var(--color-bg-base);
     color: var(--color-text-primary);
     font-family: var(--font-family);
     font-size: var(--font-size-base);
-    margin: 0;
-    padding: 0;
     -webkit-font-smoothing: antialiased;
 }
 

@@ -157,7 +157,10 @@ class TalentIntelligenceService:
             "Unknown": 0
         }
         
-        # This can be slow if there are many trainees, but for demo data it is fine.
+        domain_counts = {}
+        all_recommendations = []
+        trainee_insights = []
+        
         for t in trainees:
             intel = TalentIntelligenceService.get_trainee_intelligence(t["id"])
             if intel:
@@ -166,7 +169,46 @@ class TalentIntelligenceService:
                     distribution[status] += 1
                 else:
                     distribution["Unknown"] += 1
+                
+                domain = intel["recommendedDomain"]["domain"]
+                domain_counts[domain] = domain_counts.get(domain, 0) + 1
+                
+                # Aggregate Recommendations
+                for rec in intel["learningRecommendations"]:
+                    all_recommendations.append(rec)
                     
+                # Collect trainee insights
+                trainee_insights.append({
+                    "id": t["id"],
+                    "name": t["name"],
+                    "employeeId": t["employeeId"],
+                    "performance": intel["summary"]["overallPerformance"],
+                    "status": status,
+                    "domain": domain,
+                    "evidence": intel["projectReadiness"]["evidence"]
+                })
+        
+        # Sort and categorize trainees
+        trainee_insights.sort(key=lambda x: x["performance"], reverse=True)
+        top_performers = [x for x in trainee_insights if x["status"] in ["Project Ready", "Project Ready with Mentoring"]][:5]
+        priority_trainees = [x for x in trainee_insights if x["status"] in ["Additional Training Required", "Reassessment Recommended"]][:5]
+        
+        # Deduplicate recommendations by text
+        unique_recs = {}
+        for r in all_recommendations:
+            unique_recs[r["text"]] = r
+        priority_recs = sorted(list(unique_recs.values()), key=lambda x: 1 if x["priority"] == "High" else (2 if x["priority"] == "Medium" else 3))[:5]
+        
+        domain_distribution = [{"domain": k, "count": v} for k, v in domain_counts.items()]
+        
         return {
-            "readinessDistribution": distribution
+            "readinessDistribution": distribution,
+            "domainDistribution": domain_distribution,
+            "topPerformers": top_performers,
+            "priorityTrainees": priority_trainees,
+            "priorityRecommendations": priority_recs,
+            "organizationalSummary": {
+                "totalAssessed": len(trainee_insights),
+                "readyPercentage": (distribution["Project Ready"] + distribution["Project Ready with Mentoring"]) / max(1, len(trainee_insights)) * 100
+            }
         }

@@ -9,16 +9,17 @@ class Router {
             '/trainees': { render: () => TraineesPage.render(), name: 'Trainees' },
             '/trainee-profile': { render: (id) => TraineeProfilePage.render(id), name: 'Trainee Profile' },
             '/assessments': { render: () => AssessmentsPage.render(), name: 'Assessments' },
-            '/reports': { render: () => PlaceholderPage.render('Reports'), name: 'Reports' },
-            '/intelligence': { render: () => PlaceholderPage.render('Talent Intelligence'), name: 'Talent Intelligence' },
-            '/settings': { render: () => PlaceholderPage.render('Settings'), name: 'Settings' }
+            '/reports': { render: () => ReportsPage.render(), name: 'Reports' },
+            '/intelligence': { render: () => IntelligencePage.render(), name: 'Talent Intelligence' },
+            '/settings': { render: () => SettingsPage.render(), name: 'Settings' }
         };
 
         window.addEventListener('popstate', () => this.handleRoute());
         document.body.addEventListener('click', e => {
-            if (e.target.matches('[data-link]')) {
+            const link = e.target.closest('[data-link]');
+            if (link) {
                 e.preventDefault();
-                this.navigate(e.target.getAttribute('href'));
+                this.navigate(link.getAttribute('href'));
             }
         });
     }

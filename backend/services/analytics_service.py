@@ -120,9 +120,10 @@ class AnalyticsService:
         
         if not trainee_results:
             return {
-                "overall": {"percentage": 0, "grade": "N/A"},
+                "overall": {"percentage": 0, "grade": "N/A", "totalAssessments": 0},
                 "modules": [],
                 "recent": [],
+                "timeline": [],
                 "highestModule": None,
                 "lowestModule": None
             }
